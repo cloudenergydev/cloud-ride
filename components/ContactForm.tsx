@@ -12,13 +12,12 @@ export default function ContactForm() {
     const data = new FormData(form);
 
     try {
-      // Replace YOUR_FORM_ID with the actual Formspree ID later
-      const response = await fetch("https://formspree.io/f/mzdwrrgg", {
+      const response = await fetch("https://formspree.io/f/xrenberz", {
         method: "POST",
         body: data,
         headers: {
-          'Accept': 'application/json'
-        }
+          Accept: "application/json",
+        },
       });
       
       if (response.ok) {

@@ -1,22 +1,25 @@
 "use client";
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
+import logo from "../app/icon.png";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="fixed w-full z-50 bg-white border-b-2 border-[#0a1628] transition-all">
+    <nav className="fixed w-full z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm transition-all">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           
           <Link href="/" className="flex-shrink-0 flex items-center gap-3">
-            <div className="w-8 h-8 bg-[#0a1628] flex items-center justify-center">
-              <div className="w-3 h-3 bg-[#faa831] rounded-full"></div>
+            <div className="relative h-10 w-10 overflow-hidden rounded-2xl border border-[#0a1628]/10 bg-white shadow-sm">
+              <Image src={logo} alt="CloudRide logo" fill className="object-cover" priority />
             </div>
-            <span className="font-clash font-bold text-2xl text-[#0a1628] tracking-tight uppercase">
-              CloudRide
-            </span>
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-[.24em] text-[#0a1628]">CloudRide</p>
+              <span className="text-xs text-slate-500">Ride-hailing Nigeria</span>
+            </div>
           </Link>
 
           <div className="hidden md:flex space-x-10 items-center">
