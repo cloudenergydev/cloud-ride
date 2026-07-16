@@ -40,7 +40,7 @@ export default function Home() {
       <section className="overflow-hidden bg-[#07192a] py-20 sm:py-28">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-20 lg:px-8">
           <div className="relative order-2 aspect-[4/3] overflow-hidden rounded-3xl bg-[#1d844b] lg:order-1">
-            <Image src="/box灰色前视图.png" alt="CloudRide vehicle" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
+            <Image src="/box-grey-front.png" alt="CloudRide vehicle" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#07192a]/45 to-transparent" />
           </div>
           <div className="order-1 lg:order-2">

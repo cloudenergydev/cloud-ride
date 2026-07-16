@@ -94,7 +94,7 @@ export default function AboutPage() {
           </div>
 
           <div className="relative overflow-hidden rounded-[2.25rem] border border-white/10 bg-[#1d844b]/10 shadow-2xl shadow-black/30 aspect-[4/3] min-h-[380px]">
-            <Image src="/E Mobility Banner 1353x899.png" alt="CloudRide electric mobility" fill className="object-cover" />
+            <Image src="/e-mobility-banner.png" alt="CloudRide electric mobility" fill className="object-cover" />
           </div>
         </div>
       </section>

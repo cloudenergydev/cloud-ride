@@ -2,7 +2,6 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import logo from "../app/icon.png";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -14,7 +13,7 @@ export default function Navbar() {
           
           <Link href="/" className="flex-shrink-0 flex items-center gap-3">
             <div className="relative h-10 w-10 overflow-hidden rounded-2xl border border-[#0a1628]/10 bg-white shadow-sm">
-              <Image src={logo} alt="CloudRide logo" fill className="object-cover" priority />
+              <Image src="/icon.png" alt="CloudRide logo" fill className="object-cover" priority />
             </div>
             <div>
               <p className="text-sm font-semibold uppercase tracking-[.24em] text-[#0a1628]">CloudRide</p>

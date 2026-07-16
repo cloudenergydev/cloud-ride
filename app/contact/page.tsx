@@ -20,7 +20,7 @@ export default function ContactPage() {
             <p className="max-w-2xl text-lg leading-relaxed text-blue-100">Whether you're interested in a partnership, have a question about our service, or want to join the CloudRide network, our team is ready to help.</p>
           </div>
           <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#1d844b]/10 shadow-2xl shadow-black/20 aspect-[4/3] min-h-[340px]">
-            <Image src="/E Mobility Banner 1353x899.png" alt="Contact CloudRide for mobility solutions" fill className="object-cover" />
+            <Image src="/e-mobility-banner.png" alt="Contact CloudRide for mobility solutions" fill className="object-cover" />
           </div>
         </div>
       </section>

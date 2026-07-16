@@ -1,9 +1,9 @@
 import Image from "next/image";
 
 const fleet = [
-  { type: "Car rides", title: "Room for your day", desc: "Comfortable rides for everyday errands, meetings, and group trips.", image: "/box绿色右视图.png", className: "object-contain p-5" },
+  { type: "Car rides", title: "Room for your day", desc: "Comfortable rides for everyday errands, meetings, and group trips.", image: "/box-green-right.png", className: "object-contain p-5" },
   { type: "Bike rides", title: "Make traffic wait", desc: "Quick, affordable motorcycle rides for a more direct journey.", image: "/CE Bikes CeP 3.7- no name.png", className: "object-contain p-4" },
-  { type: "Local rides", title: "Around the corner", desc: "Flexible, friendly transport for short neighbourhood trips.", image: "/E Mobility Banner 1353x899.png", className: "object-cover" },
+  { type: "Local rides", title: "Around the corner", desc: "Flexible, friendly transport for short neighbourhood trips.", image: "/e-mobility-banner.png", className: "object-cover" },
 ];
 
 export default function VehicleShowcase() {
